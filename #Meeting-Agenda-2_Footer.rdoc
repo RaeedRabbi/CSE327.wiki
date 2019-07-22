@@ -1,0 +1,4 @@
+# Meeting Agenda 2
+1. Assign Project Task to the team members.
+2. Some paper work
+3. Decide the programming language by which we want to implement our project. 
