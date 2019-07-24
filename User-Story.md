@@ -43,12 +43,12 @@ As A: Customer
 I Want: View a list of product
 So that: Select some to purchase
 
-Confirmation/Acceptance Criteria:
-	See a thumbnail image of each product
-	Click to view details product
-	Search for a product
-	View product by category
-	Add to cart from detail page
+# Confirmation/Acceptance Criteria:
+See a thumbnail image of each product
+Click to view details product
+Search for a product
+View product by category
+Add to cart from detail page
 
 5.
 Story Name: Edit product
@@ -56,11 +56,11 @@ As A: Administrator
 I Want: update and arrange the list of product
 So that: Adjust product pricing and information
 
-Confirmation/Acceptance Criteria:
-	Add/remove product
-	Modify product image
-	Select the category for product
-	Modify category taxonomy
+#Confirmation/Acceptance Criteria:
+Add/remove product
+Modify product image
+Select the category for product
+Modify category taxonomy
 
 
 
