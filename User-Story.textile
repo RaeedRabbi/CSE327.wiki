@@ -63,7 +63,8 @@ Confirmation/Acceptance Criteria:
 -Select the category for product.
 -Modify category taxonomy.
 
-6. Story name: add to cart 
+6. 
+Story name: add to cart 
 As a: customer 
 I want to: add products in my shopping cart 
 So that: I can purchase multiple items at a time via online 
@@ -79,7 +80,8 @@ Confirmation / Acceptance Criteria :
 - Send the detailed bill in my email also show pop up confirmation message 
 - Continue shopping button and checkout button 
 
-7. Story name: Remove from cart 
+7.
+Story name: Remove from cart 
 As a: customer 
 I want to: remove product from cart 
 So that: I don't buy unnecessary things or mistakenly added products 
