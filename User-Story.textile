@@ -63,5 +63,33 @@ Confirmation/Acceptance Criteria:
 -Select the category for product.
 -Modify category taxonomy.
 
+6. Story name: add to cart 
+As a: customer 
+I want to: add products in my shopping cart 
+So that: I can purchase multiple items at a time via online 
+
+Confirmation / Acceptance Criteria : 
+- Initially cart will be empty
+- Add products to cart and select desired quantity 
+- Display message if that much quantity not available 
+- Show all items added to the cart with product id, cost and quantity 
+- Show product delivery time
+- Show the cost breakdown and grand total cost
+- Show discount details if applicable 
+- Send the detailed bill in my email also show pop up confirmation message 
+- Continue shopping button and checkout button 
+
+7. Story name: Remove from cart 
+As a: customer 
+I want to: remove product from cart 
+So that: I don't buy unnecessary things or mistakenly added products 
+
+Confirmation / Acceptance Criteria : 
+- Remove product from cart if I don't want to buy
+- Display message if I really want to remove that product from cart when remove from cart button clicked 
+- Show the time limit up to what time I can cancel order for free
+- Show if any order cancellation charge applicable 
+- Show remaining product list in my cart after undesired removing product from cart 
+- Cart will be empty after purchase/checkout 
 
 
