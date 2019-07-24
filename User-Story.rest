@@ -1,8 +1,8 @@
 1.
-Story Name : Update Product
-As an : Admin
-I want : to update any product details
-So that : It will be update all the time to the customers.
++Story Name : Update Product
++As an : Admin
++I want : to update any product details
++So that : It will be update all the time to the customers.
 
 Confirmation / Acceptance Criteria : 
   -Update an existing product of each phase like new price,new name,product availability, change the product picture etc and so on.
